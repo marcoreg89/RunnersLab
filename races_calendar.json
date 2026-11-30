@@ -1,6 +1,6 @@
 [
   {
-    "id": "f1f4c323-4029-488f-adda-1f2e64ec28f9",
+    "id": "09e53c51-26bb-49a3-8c26-7a1098ca0690",
     "date": "2026-01-06",
     "name": "XVII^ Mezza Maratona sul Brembo",
     "location": "Dalmine (BG)",
@@ -9,25 +9,7 @@
     "isInternational": false
   },
   {
-    "id": "d6cd96a4-fb94-4c8c-8bec-cd276553de0a",
-    "date": "2026-01-11",
-    "name": "VIII^ Terni Half Marathon",
-    "location": "Terni (TR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "2c8e15fe-ab43-4d3c-bdf6-e84e19afb9cf",
-    "date": "2026-01-11",
-    "name": "I^ StraGardaLake - Run Your Dream",
-    "location": "Desenzano Del Garda (BS)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "779eb57c-65e7-4bec-9dc0-600a596e86b1",
+    "id": "169730fe-c040-4dbc-ad37-5be5a5037497",
     "date": "2026-01-11",
     "name": "Annullata - XV^ Maratona Antonello da Messina",
     "location": "Messina (ME)",
@@ -36,25 +18,25 @@
     "isInternational": false
   },
   {
-    "id": "926a1daf-0f5e-4e6b-b38e-0733b3e443f1",
-    "date": "2026-01-18",
-    "name": "XXI^ Mangia’s Straragusa",
-    "location": "Ragusa (RG)",
+    "id": "5c01f425-06fa-4a68-8a78-3b5a37aa958b",
+    "date": "2026-01-11",
+    "name": "I^ StraGardaLake - Run Your Dream",
+    "location": "Desenzano Del Garda (BS)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "869a7f62-fa53-46d8-ade6-a6f7e9c1e451",
-    "date": "2026-01-18",
-    "name": "XIX^ Mezza Maratona Int.le delle Due Perle",
-    "location": "Santa Margherita Ligure (GE)",
+    "id": "66e935e6-6e04-4eb7-9e90-d46b0bda3648",
+    "date": "2026-01-11",
+    "name": "VIII^ Terni Half Marathon",
+    "location": "Terni (TR)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "958645a1-c3a0-4cd9-955e-dec9d7cfb2a2",
+    "id": "14e97567-5fd2-4d00-b20b-90ecb30937d1",
     "date": "2026-01-18",
     "name": "II^ Portofino Marathon",
     "location": "Rapallo (GE)",
@@ -63,7 +45,7 @@
     "isInternational": false
   },
   {
-    "id": "b847c0db-783c-4294-a71a-8584ab13ca57",
+    "id": "406119e2-033a-4d4f-861f-d6ae916f0b2c",
     "date": "2026-01-18",
     "name": "XXI^ Mangia’s Maratona di Ragusa",
     "location": "Ragusa (RG)",
@@ -72,7 +54,25 @@
     "isInternational": false
   },
   {
-    "id": "fb4f6f11-e7ce-4a0c-98b4-381850203d60",
+    "id": "cdd0bdaf-4018-4b00-ab40-268d3dac8919",
+    "date": "2026-01-18",
+    "name": "XXI^ Mangia’s Straragusa",
+    "location": "Ragusa (RG)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "2613c554-eb78-4d8a-a6bb-989c902e541a",
+    "date": "2026-01-18",
+    "name": "XIX^ Mezza Maratona Int.le delle Due Perle",
+    "location": "Santa Margherita Ligure (GE)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "3fea964a-26a6-4d64-b1d4-7b945155ba13",
     "date": "2026-01-25",
     "name": "XVII^ Maratonina dello Jonio 2026",
     "location": "Gallipoli (LE)",
@@ -81,7 +81,7 @@
     "isInternational": false
   },
   {
-    "id": "36ea328f-c001-432c-a9c8-4df0997046dd",
+    "id": "7fcdf2f8-1c6b-45c4-a242-4acffb3f04ba",
     "date": "2026-01-25",
     "name": "V^ Novara Half Marathon",
     "location": "Novara (NO)",
@@ -90,16 +90,7 @@
     "isInternational": false
   },
   {
-    "id": "03967fba-edb4-4377-9fcb-0ca33f8bcd05",
-    "date": "2026-01-25",
-    "name": "CAMPIONATO NAZIONALE AICS DI MEZZA MARATONA",
-    "location": "Frosinone (FR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "f3ec434a-8bf4-455b-98a4-5dd2e0e1156c",
+    "id": "4c6c9196-78fe-4e4b-ac56-46f6419d7102",
     "date": "2026-01-25",
     "name": "II^ Faenza Half Marathon",
     "location": "Faenza (RA)",
@@ -108,7 +99,16 @@
     "isInternational": false
   },
   {
-    "id": "c19db941-0b82-4eb6-9f7a-6294898c59f8",
+    "id": "61a9f43e-3836-4530-9796-372a4bed2933",
+    "date": "2026-01-25",
+    "name": "CAMPIONATO NAZIONALE AICS DI MEZZA MARATONA",
+    "location": "Frosinone (FR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "d400795b-7838-49e0-94a4-a6d1a8e80c32",
     "date": "2026-01-25",
     "name": "III^ Nuceria Paganorum Half Marathon - XXV Memorial Franco De Maio",
     "location": "Nocera Inferiore (SA)",
@@ -117,7 +117,7 @@
     "isInternational": false
   },
   {
-    "id": "be189530-6dcd-44c2-b690-c8b4fd762467",
+    "id": "c59940b1-32fa-43b0-a165-f36ad98521a6",
     "date": "2026-02-01",
     "name": "VI^ Maratona Maga Circe",
     "location": "San Felice Circeo (LT)",
@@ -126,7 +126,7 @@
     "isInternational": false
   },
   {
-    "id": "280b28f8-e3ec-448d-a917-a6ea6c42d109",
+    "id": "f5d8bc76-b5be-4e54-8161-83cb67c7a4b8",
     "date": "2026-02-01",
     "name": "XXI^ Mezza Maratona del Castello",
     "location": "Vittuone (MI)",
@@ -135,7 +135,7 @@
     "isInternational": false
   },
   {
-    "id": "fb6027fa-5e14-4594-9a46-0b97c7ac9d6b",
+    "id": "9ef67390-f961-4841-84fb-b8252e3a190f",
     "date": "2026-02-08",
     "name": "XXXV^ Maratonina di Centobuchi",
     "location": "Monteprandone (AP)",
@@ -144,16 +144,7 @@
     "isInternational": false
   },
   {
-    "id": "17b9841f-f95d-4f80-9c5f-abc6a9796cc4",
-    "date": "2026-02-08",
-    "name": "XIV^ Volkswagen Barletta Half Marathon",
-    "location": "Barletta (BT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "1ec4a095-8cab-461e-a4cc-303e89ad7a54",
+    "id": "101ce44e-1fd8-4eb1-bf6b-84d5754f8f1c",
     "date": "2026-02-08",
     "name": "XI^ Corri Fregene Half Marathon",
     "location": "Fiumicino (RM)",
@@ -162,43 +153,7 @@
     "isInternational": false
   },
   {
-    "id": "749bbe1b-f61c-4eb8-8367-c93cbc8810be",
-    "date": "2026-02-08",
-    "name": "II^ Volkswagen Barletta Marathon",
-    "location": "Barletta (BT)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "6defeb61-2eba-47e0-8a0e-7ed595b539dc",
-    "date": "2026-02-08",
-    "name": "Annullata - II^ Citta' di Vercelli Half Marathon",
-    "location": "Vercelli (VC)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "d991d4f4-cf91-42b0-9c0f-c59383789b2c",
-    "date": "2026-02-08",
-    "name": "I^ Rovigo in Love Half Marathon",
-    "location": "Rovigo (RO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "fc5b38ed-de7d-45c9-b87b-237217c78995",
-    "date": "2026-02-08",
-    "name": "XIII^ Bergamo21",
-    "location": "Bergamo (BG)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "4a8c8ef4-619c-47d4-a6ae-539bf418b358",
+    "id": "86944bce-c6fe-4877-b411-e221a2d905e7",
     "date": "2026-02-08",
     "name": "XII^ Maratonina dei Nebrodi - Memorial Finanziere Maurizio Gorgone",
     "location": "Sant'agata Di Militello (ME)",
@@ -207,16 +162,52 @@
     "isInternational": false
   },
   {
-    "id": "a5199fb2-94dc-4666-ae8b-23e97ebf58ea",
-    "date": "2026-02-15",
-    "name": "IX^ White Marble Marathon",
-    "location": "Carrara (MS)",
+    "id": "f4a1944f-e6cd-41c2-b256-e0a8d4572a6a",
+    "date": "2026-02-08",
+    "name": "II^ Volkswagen Barletta Marathon",
+    "location": "Barletta (BT)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "64948bdd-eb2a-4142-9a99-fa2bda54890c",
+    "id": "1c7b5728-e57f-43b2-806b-ac1f0519fb15",
+    "date": "2026-02-08",
+    "name": "XIV^ Volkswagen Barletta Half Marathon",
+    "location": "Barletta (BT)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "35e03bc4-ebe8-4a41-bf06-209402c73a14",
+    "date": "2026-02-08",
+    "name": "Annullata - II^ Citta' di Vercelli Half Marathon",
+    "location": "Vercelli (VC)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "2a90e6f4-61dc-4df4-bc58-669c039e3881",
+    "date": "2026-02-08",
+    "name": "I^ Rovigo in Love Half Marathon",
+    "location": "Rovigo (RO)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "126de133-2477-45e1-8657-6012eeba1acb",
+    "date": "2026-02-08",
+    "name": "XIII^ Bergamo21",
+    "location": "Bergamo (BG)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "d079d0b8-c264-4f1b-9708-70904ed0844b",
     "date": "2026-02-15",
     "name": "IX^ World Running Academy Half Marathon",
     "location": "Carrara (MS)",
@@ -225,16 +216,7 @@
     "isInternational": false
   },
   {
-    "id": "27a91bda-f38a-48f4-90dc-3507b5071fc0",
-    "date": "2026-02-15",
-    "name": "XV^ Maratona di San Valentino",
-    "location": "Terni (TR)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "cc68716e-71f3-448d-a903-79799521eb8a",
+    "id": "2289af94-dea2-4cfb-b697-e636bcc61224",
     "date": "2026-02-15",
     "name": "XIX^ Romeo & Giulietta Run Half Marathon",
     "location": "Verona (VR)",
@@ -243,7 +225,7 @@
     "isInternational": false
   },
   {
-    "id": "92e43898-97d0-4d86-9c03-82ac5ef374c7",
+    "id": "cf6a60c8-1e76-42bd-9477-a360d0d21c06",
     "date": "2026-02-15",
     "name": "XV^ Mezza Maratona di San Valentino",
     "location": "Terni (TR)",
@@ -252,16 +234,25 @@
     "isInternational": false
   },
   {
-    "id": "c07e2cab-f36a-4ccb-a9ab-7a155705e5ce",
-    "date": "2026-02-21",
-    "name": "V^ Ultramaratona del Conero - 30km",
-    "location": "Porto Recanati (MC)",
+    "id": "6c2d0ebd-5485-4958-a86d-26f76727f247",
+    "date": "2026-02-15",
+    "name": "IX^ White Marble Marathon",
+    "location": "Carrara (MS)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "aeb552a5-6ef8-43a2-87aa-d62abf43d58b",
+    "id": "f74ce003-5f8e-4da1-9926-b59a38002cac",
+    "date": "2026-02-15",
+    "name": "XV^ Maratona di San Valentino",
+    "location": "Terni (TR)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "8a6cada6-8da7-4fda-a815-aef46b8950b7",
     "date": "2026-02-21",
     "name": "V^ Ultramaratona del Conero - 10km",
     "location": "Porto Recanati (MC)",
@@ -270,52 +261,16 @@
     "isInternational": false
   },
   {
-    "id": "97979ad1-281a-47bb-9133-413110a1af3d",
-    "date": "2026-02-22",
-    "name": "XII^ Mezza Maratona di Oristano",
-    "location": "Oristano (OR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "518ee5a0-08df-4f34-8704-57eb0e54f9f7",
-    "date": "2026-02-22",
-    "name": "XV^ Mezza Maratona \"Eufemio da Messina\"",
-    "location": "Messina (ME)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "45de2e53-458f-4de3-af17-087902c27d3f",
-    "date": "2026-02-22",
-    "name": "XII^ Mezza Maratona di Oristano (km 10)",
-    "location": "Oristano (OR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "70db506f-e4ee-4d4a-9c78-6c8ab52abe72",
-    "date": "2026-02-22",
-    "name": "XXVII^ Verdi Marathon (km 21,0975)",
-    "location": "Salsomaggiore Terme (PR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "dffd6348-7b84-4366-ab76-fe4e7d3f5998",
-    "date": "2026-02-22",
-    "name": "XXVII^ Verdi Marathon (km 42,195)",
-    "location": "Salsomaggiore Terme (PR)",
+    "id": "61776952-55a9-467a-9c70-73872597a322",
+    "date": "2026-02-21",
+    "name": "V^ Ultramaratona del Conero - 30km",
+    "location": "Porto Recanati (MC)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "cf981eb4-db92-4bd0-b42a-7d5b1e1fec90",
+    "id": "34176f7e-1f77-45f5-aaf5-42746c361e3b",
     "date": "2026-02-22",
     "name": "XXIII^ Maratonina di Treviglio",
     "location": "Treviglio (BG)",
@@ -324,16 +279,43 @@
     "isInternational": false
   },
   {
-    "id": "442ea073-ee8e-4893-bf4e-37ac8137939c",
+    "id": "b0eaee36-22cb-4bf6-ab2f-f0da3225c569",
     "date": "2026-02-22",
-    "name": "XII^ Napoli City Half Marathon",
-    "location": "Napoli (NA)",
+    "name": "XV^ Mezza Maratona \"Eufemio da Messina\"",
+    "location": "Messina (ME)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "76970f33-3f71-40b3-bc65-378fa5153b77",
+    "id": "a0a779f2-ec74-41f3-9270-d41fb0912ff5",
+    "date": "2026-02-22",
+    "name": "XII^ Mezza Maratona di Oristano",
+    "location": "Oristano (OR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "04101ee2-2864-4b21-9853-404e7a023bb3",
+    "date": "2026-02-22",
+    "name": "XXVII^ Verdi Marathon (km 21,0975)",
+    "location": "Salsomaggiore Terme (PR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "dd6b415f-4718-43e4-b407-d6dcd188a470",
+    "date": "2026-02-22",
+    "name": "XXVII^ Verdi Marathon (km 42,195)",
+    "location": "Salsomaggiore Terme (PR)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "cc09a9d1-6d76-4bfe-9afc-af7f89be9dfa",
     "date": "2026-02-22",
     "name": "XI^ La Mezza del Marchesato",
     "location": "Saluzzo (CN)",
@@ -342,25 +324,25 @@
     "isInternational": false
   },
   {
-    "id": "7263e0c4-401e-4980-95a2-2c12e7a04f1e",
-    "date": "2026-03-01",
-    "name": "XXII^ Run Tune Up",
-    "location": "Bologna (BO)",
+    "id": "b04d44bc-6126-4c35-81af-acac5c5e464a",
+    "date": "2026-02-22",
+    "name": "XII^ Napoli City Half Marathon",
+    "location": "Napoli (NA)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "2d4c1cee-8182-4d9f-8b6d-db08df5fbe76",
-    "date": "2026-03-01",
-    "name": "LI^ RomaOstia Half Marathon",
-    "location": "Roma RM",
+    "id": "2042f992-5f28-40ab-9a36-9b0734d57f42",
+    "date": "2026-02-22",
+    "name": "XII^ Mezza Maratona di Oristano (km 10)",
+    "location": "Oristano (OR)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "7d141be5-b0b3-4f91-bc13-379b622ffb9f",
+    "id": "d562df6c-875a-4ab1-96eb-e6c69ec6673c",
     "date": "2026-03-01",
     "name": "V^ Bologna Marathon",
     "location": "Bologna (BO)",
@@ -369,7 +351,7 @@
     "isInternational": false
   },
   {
-    "id": "6ce4e9a1-050e-4869-ad62-93ee8790b386",
+    "id": "14428236-0c07-4863-8623-54a07d342586",
     "date": "2026-03-01",
     "name": "XVII^ Lecco City Half Marathon",
     "location": "Lecco (LC)",
@@ -378,34 +360,25 @@
     "isInternational": false
   },
   {
-    "id": "ee835cd8-36a2-4aa6-a285-6655d7b3953c",
-    "date": "2026-03-08",
-    "name": "L^ Stracivitanova",
-    "location": "Civitanova Marche (MC)",
+    "id": "04266826-41b6-4053-8b53-d3f394581410",
+    "date": "2026-03-01",
+    "name": "XXII^ Run Tune Up",
+    "location": "Bologna (BO)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "b5319942-5657-4818-b838-9bb5f9b50c02",
-    "date": "2026-03-08",
-    "name": "XXVII^ Maratonina Comune di Brugnera - Alto Livenza",
-    "location": "Brugnera (PN)",
+    "id": "703afd69-9fc3-4306-84db-6c2ccead0ff2",
+    "date": "2026-03-01",
+    "name": "LI^ RomaOstia Half Marathon",
+    "location": "Roma RM",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "2e700e31-266b-423c-b7fd-143d18f67644",
-    "date": "2026-03-08",
-    "name": "XI^ Run For Life 21Km",
-    "location": "Monza (MB)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "cd458933-580d-485e-8795-24cee4ed2b45",
+    "id": "5758cb65-f839-4269-8d0f-80b9f8db1788",
     "date": "2026-03-08",
     "name": "XII^ Maratonina del Golfo",
     "location": "Gela (CL)",
@@ -414,43 +387,7 @@
     "isInternational": false
   },
   {
-    "id": "5ea90f07-cbfd-40fa-b5c2-5fc6bf1d14ae",
-    "date": "2026-03-08",
-    "name": "XIV^ Brescia Half Marathon",
-    "location": "Brescia (BS)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "68df578d-2a92-4db7-82d7-4657dbe8c3d4",
-    "date": "2026-03-08",
-    "name": "XIV^ Mezza Maratona Citta' di Imperia",
-    "location": "Imperia (IM)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "a1fd3f88-6062-4244-a87f-da1c0ede1b57",
-    "date": "2026-03-08",
-    "name": "XVI^ Mare&Sale Half Marathon",
-    "location": "Margherita Di Savoia (BT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "7c36b8d3-c9af-4716-b4f8-8208d8c1d943",
-    "date": "2026-03-08",
-    "name": "XXIV^ Brescia Art Marathon",
-    "location": "Brescia (BS)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b030c16d-ea65-451a-9642-12dad3e4471b",
+    "id": "4cad7bb9-e529-4888-82b2-f616b30335ea",
     "date": "2026-03-08",
     "name": "Annullata - XIII^ Mezza Maratona Citta' di Enna",
     "location": "Enna (EN)",
@@ -459,7 +396,16 @@
     "isInternational": false
   },
   {
-    "id": "eb4aae0d-09c9-4c55-8729-01e97666060a",
+    "id": "fe476488-1b41-4ca3-a1b7-8f01f21fc159",
+    "date": "2026-03-08",
+    "name": "XXVII^ Maratonina Comune di Brugnera - Alto Livenza",
+    "location": "Brugnera (PN)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "c1a1b4e5-b749-41d0-8214-c96c6e71ed12",
     "date": "2026-03-08",
     "name": "V^ Derthona Half Marathon",
     "location": "Tortona (AL)",
@@ -468,25 +414,7 @@
     "isInternational": false
   },
   {
-    "id": "2f542d3b-3a6a-42b8-9918-46cd15b0e189",
-    "date": "2026-03-08",
-    "name": "XVIII^ Lago Maggiore Half Marathon - Mezza Maratona",
-    "location": "Verbania (VB)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "bc349ec7-bc79-4d03-b537-23d2d4a731d3",
-    "date": "2026-03-08",
-    "name": "XVIII^ Lago Maggiore Half Marathon - 10 km",
-    "location": "Verbania (VB)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "3aab359a-17b0-4254-91d6-d31fdbb826f6",
+    "id": "6ada60a1-8afe-4d08-8bbd-a9da8a7f5e48",
     "date": "2026-03-08",
     "name": "XIX^ Strasimeno Half Marathon",
     "location": "Castiglione Del Lago (PG)",
@@ -495,7 +423,7 @@
     "isInternational": false
   },
   {
-    "id": "aeddfea5-4177-49ac-818e-fcb6d2e1b0c3",
+    "id": "bd7e18b1-7a40-47c5-873f-e339d9f22f87",
     "date": "2026-03-08",
     "name": "XIX^ Strasimeno Marathon",
     "location": "Castiglione Del Lago (PG)",
@@ -504,25 +432,79 @@
     "isInternational": false
   },
   {
-    "id": "cfd83066-b721-4481-9930-ef86190f2ab4",
-    "date": "2026-03-15",
-    "name": "VIII^ La 21 di Reggio",
-    "location": "Reggio Nell'emilia (RE)",
+    "id": "6f3d30f6-9b00-4c01-bd98-147b8964072b",
+    "date": "2026-03-08",
+    "name": "XVIII^ Lago Maggiore Half Marathon - 10 km",
+    "location": "Verbania (VB)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "0cf0b1ee-5626-417f-87da-8cc284ca31be",
-    "date": "2026-03-15",
-    "name": "XI^ Maratonina della Vittoria",
-    "location": "Vittorio Veneto (TV)",
+    "id": "f921d6b5-5947-4ff0-9cf0-4e3b19a65c2d",
+    "date": "2026-03-08",
+    "name": "XIV^ Brescia Half Marathon",
+    "location": "Brescia (BS)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "60ee566d-e36b-41d2-b773-f9c976ab8140",
+    "id": "b12287c1-a5b4-4bc0-9d9e-15d888976ac3",
+    "date": "2026-03-08",
+    "name": "XXIV^ Brescia Art Marathon",
+    "location": "Brescia (BS)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "66b3564d-33f1-4001-ae7f-73c2f697b610",
+    "date": "2026-03-08",
+    "name": "XVI^ Mare&Sale Half Marathon",
+    "location": "Margherita Di Savoia (BT)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "f7510d19-e2c1-47ae-ad71-f346e4c61575",
+    "date": "2026-03-08",
+    "name": "L^ Stracivitanova",
+    "location": "Civitanova Marche (MC)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "382944f2-6f91-4e98-b460-7459572c266b",
+    "date": "2026-03-08",
+    "name": "XIV^ Mezza Maratona Citta' di Imperia",
+    "location": "Imperia (IM)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "ff0a4c3c-0894-4ae8-bfb9-6ed328e9c21f",
+    "date": "2026-03-08",
+    "name": "XVIII^ Lago Maggiore Half Marathon - Mezza Maratona",
+    "location": "Verbania (VB)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "d8aa1c57-e23e-4024-a50c-77127829e1e0",
+    "date": "2026-03-08",
+    "name": "XI^ Run For Life 21Km",
+    "location": "Monza (MB)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "cb337f46-171f-40ff-97fc-6176a3cb506e",
     "date": "2026-03-15",
     "name": "XIX^ Scarpadoro Half Marathon",
     "location": "Vigevano (PV)",
@@ -531,7 +513,7 @@
     "isInternational": false
   },
   {
-    "id": "06f23f27-20c6-4e57-84c8-879cbd97d8f7",
+    "id": "bb58dbcf-7543-4c04-9bed-d30b7fd36f91",
     "date": "2026-03-15",
     "name": "III^ Mezza Maratona “21k Tra Storia e Natura”",
     "location": "Lecce (LE)",
@@ -540,7 +522,25 @@
     "isInternational": false
   },
   {
-    "id": "20e0f696-3153-4f50-bcca-663040d3b903",
+    "id": "464c3f17-509f-4ce2-9ca6-c14cd47fc660",
+    "date": "2026-03-15",
+    "name": "XI^ Maratonina della Vittoria",
+    "location": "Vittorio Veneto (TV)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "22ce10a3-cdc1-48d8-abc9-29bd99b21b40",
+    "date": "2026-03-15",
+    "name": "VIII^ La 21 di Reggio",
+    "location": "Reggio Nell'emilia (RE)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "c1b454f7-d1e5-4095-9b8f-9a9db621b09f",
     "date": "2026-03-22",
     "name": "XXIX^ Dogi's Half Marathon",
     "location": "Fiesso D'artico (VE)",
@@ -549,16 +549,7 @@
     "isInternational": false
   },
   {
-    "id": "41436974-489f-45ac-8a32-7b47df999d0e",
-    "date": "2026-03-22",
-    "name": "III^ Cervia Run (21,0975 km)",
-    "location": "Cervia (RA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "e85999a1-da3b-4bb2-aa98-77cd4cb0f04a",
+    "id": "9225ccb8-7274-43c2-bebd-e07810e79fc3",
     "date": "2026-03-22",
     "name": "XXXI^ Run Rome The Marathon",
     "location": "Roma RM",
@@ -567,7 +558,16 @@
     "isInternational": false
   },
   {
-    "id": "9c0cd880-daad-4e56-9bf9-3ceff8c80475",
+    "id": "5e01fe17-8da8-4e86-a23a-22bad4fc05fe",
+    "date": "2026-03-22",
+    "name": "III^ Cervia Run (21,0975 km)",
+    "location": "Cervia (RA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "3c2182e2-88ab-4a2b-8565-ba758eb4523d",
     "date": "2026-03-22",
     "name": "XIII^ Bossoni Half Marathon",
     "location": "Orzinuovi (BS)",
@@ -576,7 +576,7 @@
     "isInternational": false
   },
   {
-    "id": "9c9967eb-8669-4ac0-9767-ef8194fab7df",
+    "id": "35d5ad26-6633-4b98-bbd5-f1a4221895ed",
     "date": "2026-03-29",
     "name": "V^ Half Marathon \"La Mezza del Metauro\"",
     "location": "Fossombrone (PU)",
@@ -585,25 +585,7 @@
     "isInternational": false
   },
   {
-    "id": "a7cc2e97-d264-415c-a49f-554357886c6d",
-    "date": "2026-03-29",
-    "name": "II^ Half Marathon \"Memorial Enzo Ferrari\"",
-    "location": "Maranello (MO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "7382a08c-80ac-4354-b6e9-71397eb4072f",
-    "date": "2026-03-29",
-    "name": "XXXIV^ Mezza Maratona di Latina",
-    "location": "Latina (LT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b0a8f26e-d1b1-4f06-8674-b35f74534fd9",
+    "id": "e46dd82f-ec3c-4b05-8a35-842a9356a879",
     "date": "2026-03-29",
     "name": "XI^ Savona Half Marathon",
     "location": "Savona (SV)",
@@ -612,7 +594,7 @@
     "isInternational": false
   },
   {
-    "id": "2833e669-d0e3-493c-aa9d-9e02f07c73f0",
+    "id": "77abd932-0343-4414-aa40-6fdeeb45842f",
     "date": "2026-03-29",
     "name": "XXII^ Mezza Maratona della Concordia Citta' di Agrigento",
     "location": "Agrigento (AG)",
@@ -621,7 +603,16 @@
     "isInternational": false
   },
   {
-    "id": "470c60a3-6375-4052-a84b-8285a95aaec2",
+    "id": "f9015dee-b753-4f37-9ada-d4a28af42e75",
+    "date": "2026-03-29",
+    "name": "II^ Half Marathon \"Memorial Enzo Ferrari\"",
+    "location": "Maranello (MO)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "27001c3c-2adc-4ba1-b709-e0b6fc99b401",
     "date": "2026-03-29",
     "name": "Annullata - I^ Valle dell'Agno Half Marathon",
     "location": "Trissino (VI)",
@@ -630,16 +621,16 @@
     "isInternational": false
   },
   {
-    "id": "d3ac4b59-1acb-4d3f-934b-90d6f3786de7",
-    "date": "2026-04-12",
-    "name": "V^ Lake Garda 42 (21,0975 km)",
-    "location": "Arco (TN)",
+    "id": "edc881aa-c333-4fb7-85f8-c48eb4e68413",
+    "date": "2026-03-29",
+    "name": "XXXIV^ Mezza Maratona di Latina",
+    "location": "Latina (LT)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "cfaeea04-21da-45c5-8275-848d82a8fde4",
+    "id": "9eadc56f-189b-4cf0-864c-20c6282912d1",
     "date": "2026-04-12",
     "name": "IV^ ScoglittiRace IV Half Marathon Trofeo Pescamare",
     "location": "Vittoria (RG)",
@@ -648,7 +639,7 @@
     "isInternational": false
   },
   {
-    "id": "39904cc2-e35b-46d4-a801-4763b475e390",
+    "id": "c228f208-cdb6-480d-80aa-e9fd89dade9f",
     "date": "2026-04-12",
     "name": "II^ Mezza Maratona del Sulcis/Cammino Minerario di Santa Barbara",
     "location": "Santadi (CI)",
@@ -657,25 +648,7 @@
     "isInternational": false
   },
   {
-    "id": "6daa7737-32a1-4fe8-a488-14a5931e632c",
-    "date": "2026-04-12",
-    "name": "XXIV^ Wizz Air Milano Marathon",
-    "location": "Milano (MI)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "a5834a60-5055-4245-b379-9a86ffe36a76",
-    "date": "2026-04-12",
-    "name": "XXVII^ Mezza Due Laghi - 10 km",
-    "location": "Gravellona Toce (VB)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b5ebf249-4756-43cd-a272-2ed32920cbfd",
+    "id": "f1cd89c9-95cb-46ae-9481-b224c2573eef",
     "date": "2026-04-12",
     "name": "XXVI^ Mezza Maratona dei Fiori",
     "location": "San Benedetto Del Tronto (AP)",
@@ -684,25 +657,7 @@
     "isInternational": false
   },
   {
-    "id": "fcc9b539-4439-4ce5-9728-678cd35d139a",
-    "date": "2026-04-12",
-    "name": "I^ Mezza Maratona del Sulcis/Cammino Minerario di Santa Barbara (km 10)",
-    "location": "Santadi (CI)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b597bcd1-bc54-4eb2-813b-9c00d6b0a751",
-    "date": "2026-04-12",
-    "name": "V^ Lake Garda 42",
-    "location": "Limone Sul Garda (BS)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "75b68136-4184-4c12-b0cb-6a4316cddfb9",
+    "id": "f018e8d4-a6f5-43b1-a389-9be6732a0bd9",
     "date": "2026-04-12",
     "name": "XXVII^ Mezza Due Laghi - Mezza Maratona",
     "location": "Gravellona Toce (VB)",
@@ -711,16 +666,16 @@
     "isInternational": false
   },
   {
-    "id": "8a896574-33f8-4ccc-b92b-5b2d6b3c5557",
+    "id": "4439349e-a260-4faf-9ecd-935a4db80b40",
     "date": "2026-04-12",
-    "name": "XLVIII^ Maratona del Lamone",
-    "location": "Russi (RA)",
+    "name": "XXIV^ Wizz Air Milano Marathon",
+    "location": "Milano (MI)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "90b71af0-1c53-487b-ba34-d41c3c03b0dc",
+    "id": "e93a6aa6-0537-4812-aaed-b33fb0445010",
     "date": "2026-04-12",
     "name": "XXV^ Agropoli Paestum Half Marathon",
     "location": "Agropoli (SA)",
@@ -729,61 +684,52 @@
     "isInternational": false
   },
   {
-    "id": "52da93a2-7560-47c0-a393-1c580585ab87",
-    "date": "2026-04-19",
-    "name": "CAMPIONATO ITALIANO INDIVIDUALE ASSOLUTO DI MARATONA",
-    "location": "Rimini (RN)",
+    "id": "5e0343aa-4d41-47ad-962b-bbd8c76823d0",
+    "date": "2026-04-12",
+    "name": "V^ Lake Garda 42 (21,0975 km)",
+    "location": "Arco (TN)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "0f828ca2-4abe-47be-8110-af6e7b2000e4",
+    "date": "2026-04-12",
+    "name": "V^ Lake Garda 42",
+    "location": "Limone Sul Garda (BS)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "aef281f5-3442-4533-9caf-7467ef8eb9aa",
-    "date": "2026-04-19",
-    "name": "IV^ Rimini Half Marathon",
-    "location": "Rimini (RN)",
+    "id": "6f6ceac1-398a-4b89-82d9-d07f03abc4e7",
+    "date": "2026-04-12",
+    "name": "XXVII^ Mezza Due Laghi - 10 km",
+    "location": "Gravellona Toce (VB)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "0f5a5a00-574a-43bc-95ee-450db996d476",
-    "date": "2026-04-19",
-    "name": "XXXVI^ Maratonina Citta' di Prato - Prato Half Marathon",
-    "location": "Prato (PO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "bdf05605-48ab-4dba-be7c-c4d4b66f016d",
-    "date": "2026-04-19",
-    "name": "II^ Mezza Maratona delle due Province Reverse - Siracusa Ragusa",
-    "location": "Rosolini (SR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "1d9ebf76-333d-4e18-98d9-e9a173b2c5b8",
-    "date": "2026-04-19",
-    "name": "XX^ Mezza Maratona Int.le di Genova",
-    "location": "Genova (GE)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "da4f165f-73fc-470e-81e9-4b262f218939",
-    "date": "2026-04-19",
-    "name": "XI^ Rimini Marathon",
-    "location": "Rimini (RN)",
+    "id": "938ddec9-404d-4c50-9e27-e3c3a3a24983",
+    "date": "2026-04-12",
+    "name": "XLVIII^ Maratona del Lamone",
+    "location": "Russi (RA)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "a23e0542-a418-4e75-81c2-6c60468a0fff",
+    "id": "0937e694-80d3-4e7c-b431-4f8e2f552e3c",
+    "date": "2026-04-12",
+    "name": "I^ Mezza Maratona del Sulcis/Cammino Minerario di Santa Barbara (km 10)",
+    "location": "Santadi (CI)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "3d0d281e-3ad1-4b41-9867-9e6060bbac66",
     "date": "2026-04-19",
     "name": "XI^ La Mezza di Torino",
     "location": "Torino (TO)",
@@ -792,16 +738,61 @@
     "isInternational": false
   },
   {
-    "id": "b44e525d-699e-47df-8352-24a72ea7be5c",
-    "date": "2026-04-26",
-    "name": "II^ Sigel Marsala Marathon - Citta' Garibaldina",
-    "location": "Marsala (TP)",
+    "id": "df3160df-bcec-4485-8618-b25f582df8df",
+    "date": "2026-04-19",
+    "name": "XI^ Rimini Marathon",
+    "location": "Rimini (RN)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "18152be0-f2bd-4cdc-b077-9128f012b13a",
+    "id": "a72957f1-ad31-4f9c-8cc6-8f1424a15302",
+    "date": "2026-04-19",
+    "name": "XXXVI^ Maratonina Citta' di Prato - Prato Half Marathon",
+    "location": "Prato (PO)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "0d586f5e-3ab4-48e6-b0a4-f36229e680ac",
+    "date": "2026-04-19",
+    "name": "CAMPIONATO ITALIANO INDIVIDUALE ASSOLUTO DI MARATONA",
+    "location": "Rimini (RN)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "cf1a78f3-aee6-4c3a-8bd8-fbd8e6d9d808",
+    "date": "2026-04-19",
+    "name": "II^ Mezza Maratona delle due Province Reverse - Siracusa Ragusa",
+    "location": "Rosolini (SR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "c2d05d8a-9cf0-45a8-b7c8-d04ce6554c26",
+    "date": "2026-04-19",
+    "name": "IV^ Rimini Half Marathon",
+    "location": "Rimini (RN)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "f906cb1b-560d-4147-80b2-c054da5bb1ec",
+    "date": "2026-04-19",
+    "name": "XX^ Mezza Maratona Int.le di Genova",
+    "location": "Genova (GE)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "cbfb0ef1-5384-4a8a-96bf-9aeddf1b8fa8",
     "date": "2026-04-26",
     "name": "VII^ EcoRun Varese 21100 Half Marathon",
     "location": "Varese (VA)",
@@ -810,16 +801,7 @@
     "isInternational": false
   },
   {
-    "id": "860e4e86-c51d-4740-9382-2ba451d49c8d",
-    "date": "2026-04-26",
-    "name": "I^ Mezza Maratona \"Terre a Levante\"",
-    "location": "Andrano (LE)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "c10b32c7-3c2d-41e0-8cd3-13d8ea6acdea",
+    "id": "071e9033-f6f8-4d06-b418-bdd7e216712d",
     "date": "2026-04-26",
     "name": "XI^ Sigel Marsala HalfMarathon - Citta' Garibaldina",
     "location": "Marsala (TP)",
@@ -828,34 +810,25 @@
     "isInternational": false
   },
   {
-    "id": "75f0355f-f0c8-4b4e-be30-e36c12d3cf2c",
+    "id": "aac836c4-d82a-4ea1-935f-a5755f57f8fa",
     "date": "2026-04-26",
-    "name": "XXVI^ Padova Marathon",
-    "location": "Padova (PD)",
+    "name": "II^ Sigel Marsala Marathon - Citta' Garibaldina",
+    "location": "Marsala (TP)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "9c93bcbd-b71a-4c6d-9b6c-73cb82c8004a",
+    "id": "02734dad-7dca-4f85-b8dc-4adc93a29562",
     "date": "2026-04-26",
-    "name": "XVII^ Padova Half Marathon",
-    "location": "Padova (PD)",
+    "name": "I^ Mezza Maratona \"Terre a Levante\"",
+    "location": "Andrano (LE)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "7296e6a9-1188-4d68-b6e3-2fce54f142b3",
-    "date": "2026-04-26",
-    "name": "XII^ Corri Con Gioia",
-    "location": "Gioia Del Colle (BA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "51ad920c-7336-4523-b1d2-cc8434da3378",
+    "id": "302bcfb8-115b-47f6-a866-da828a4326b3",
     "date": "2026-04-26",
     "name": "XIV^ Conero Running",
     "location": "Numana (AN)",
@@ -864,16 +837,34 @@
     "isInternational": false
   },
   {
-    "id": "8c2cd823-829b-4bf1-8010-43e87d11f2d1",
-    "date": "2026-05-01",
-    "name": "II^ Maratona di Riso Italiano Half",
-    "location": "Santhià (VC)",
+    "id": "087ad5de-d34a-4abd-8b0d-af879f979a9b",
+    "date": "2026-04-26",
+    "name": "XXVI^ Padova Marathon",
+    "location": "Padova (PD)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "1e8eff66-e641-4435-b42c-3bbded8e6a09",
+    "date": "2026-04-26",
+    "name": "XVII^ Padova Half Marathon",
+    "location": "Padova (PD)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "2ac3bb46-b3ad-4ff4-aec0-4f355ff4587d",
+    "id": "cfd7315a-8ceb-41ea-9c29-bc1545465d25",
+    "date": "2026-04-26",
+    "name": "XII^ Corri Con Gioia",
+    "location": "Gioia Del Colle (BA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "fc421852-49c7-4a6a-a25e-ddac95f656e6",
     "date": "2026-05-01",
     "name": "II^ Maratona di Riso Italiano (10km)",
     "location": "Santhià (VC)",
@@ -882,7 +873,7 @@
     "isInternational": false
   },
   {
-    "id": "c568d411-83b1-4eb2-9bd7-639dfcd348d9",
+    "id": "ffa5b461-2b49-4ea4-8ba7-ba45769cc187",
     "date": "2026-05-01",
     "name": "II^ Maratona di Riso Italiano",
     "location": "Santhià (VC)",
@@ -891,79 +882,16 @@
     "isInternational": false
   },
   {
-    "id": "753b6d90-e960-453a-ad7c-19d15d6cb311",
-    "date": "2026-05-03",
-    "name": "XV^ Trieste 42K",
-    "location": "Trieste (TS)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "449eff82-7f47-47ee-bf56-0433a354ee03",
-    "date": "2026-05-03",
-    "name": "XII^ Lucca Half Marathon",
-    "location": "Lucca (LU)",
+    "id": "4252c041-58e3-4c52-a292-d4f950380893",
+    "date": "2026-05-01",
+    "name": "II^ Maratona di Riso Italiano Half",
+    "location": "Santhià (VC)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "eb39b865-bbed-49bf-a9bc-cd4f73e05282",
-    "date": "2026-05-03",
-    "name": "XXX^ Trieste 21K",
-    "location": "Trieste (TS)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "d8ac67b1-a001-422a-a72b-f1f392994cd3",
-    "date": "2026-05-03",
-    "name": "VI^ Mezza del Santo",
-    "location": "San Giovanni Rotondo (FG)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "18615c37-5c2e-4e14-a4be-4d4b16320713",
-    "date": "2026-05-03",
-    "name": "XXV^ Maratonina Citta' di Terrasini",
-    "location": "Terrasini (PA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "be63ada9-1608-4fd6-8b7c-c65277282b29",
-    "date": "2026-05-03",
-    "name": "V^ Med Marathon",
-    "location": "Bari (BA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "571d3bf6-24b3-4fa0-a3c6-d80eb4f6fd30",
-    "date": "2026-05-03",
-    "name": "VII^ Half ColleMar-athon",
-    "location": "Terre Roveresche PU",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "bd1791b9-6355-4308-9598-be4671c6de0b",
-    "date": "2026-05-03",
-    "name": "III^ Olbia21K Straolbia 36",
-    "location": "Olbia (OT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "5cd04e9c-168a-4a41-b0a8-6b62444b0907",
+    "id": "07d0b941-1f94-4593-bbd4-a4c3482f6027",
     "date": "2026-05-03",
     "name": "LIII^ Stramilano Half Marathon",
     "location": "Milano (MI)",
@@ -972,7 +900,43 @@
     "isInternational": false
   },
   {
-    "id": "e6a50efc-aabb-44ac-a1d4-8f5b4902a131",
+    "id": "8fb48810-6493-40fc-9fc1-28249e8433e2",
+    "date": "2026-05-03",
+    "name": "XXX^ Trieste 21K",
+    "location": "Trieste (TS)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "3ff8f53c-b3b8-4c8c-bf96-692bdd661eb5",
+    "date": "2026-05-03",
+    "name": "III^ Olbia21K Straolbia 36",
+    "location": "Olbia (OT)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "791fe640-cc39-4c60-baba-33082b16b036",
+    "date": "2026-05-03",
+    "name": "XV^ Trieste 42K",
+    "location": "Trieste (TS)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "a84f8538-2b88-47f2-b37c-f27b5bee93df",
+    "date": "2026-05-03",
+    "name": "VII^ Half ColleMar-athon",
+    "location": "Terre Roveresche PU",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "66981816-ebab-44a3-b269-f4b7fc4953be",
     "date": "2026-05-03",
     "name": "XXII^ ColleMar-athon",
     "location": "Terre Roveresche PU",
@@ -981,7 +945,43 @@
     "isInternational": false
   },
   {
-    "id": "6ea7dee7-e99f-44c6-925d-e62dbc0b2f7a",
+    "id": "e9df99d4-fab6-4505-b51d-48b9fec0e3ab",
+    "date": "2026-05-03",
+    "name": "V^ Med Marathon",
+    "location": "Bari (BA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "6cb9f0e8-daef-4e6e-8436-d47218f00523",
+    "date": "2026-05-03",
+    "name": "VI^ Mezza del Santo",
+    "location": "San Giovanni Rotondo (FG)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "489000d2-7f70-4cfd-b0b3-de7fa5166974",
+    "date": "2026-05-03",
+    "name": "XII^ Lucca Half Marathon",
+    "location": "Lucca (LU)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "fbaf6152-249b-41dd-b907-9df40698370f",
+    "date": "2026-05-03",
+    "name": "XXV^ Maratonina Citta' di Terrasini",
+    "location": "Terrasini (PA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "51965589-bb47-4c4e-9b75-084057450e32",
     "date": "2026-05-09",
     "name": "V^ Comacchio Half Marathon",
     "location": "Comacchio (FE)",
@@ -990,16 +990,7 @@
     "isInternational": false
   },
   {
-    "id": "dabc6258-88c1-4b51-866d-a0a39ade59ea",
-    "date": "2026-05-10",
-    "name": "X^ Bibione Half Marathon",
-    "location": "Bibione VE",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "6884e00f-46e5-4b2b-8e82-031600221644",
+    "id": "2c6c3411-d3e8-4092-84b9-d06b1c52faaa",
     "date": "2026-05-10",
     "name": "XXIX^ Placentia Half Marathon",
     "location": "Piacenza (PC)",
@@ -1008,7 +999,16 @@
     "isInternational": false
   },
   {
-    "id": "3ed9f8ed-728d-4ac0-8e2e-36ea121a7255",
+    "id": "2d02804c-d40c-4926-85af-248f6cc1c2e3",
+    "date": "2026-05-10",
+    "name": "X^ Bibione Half Marathon",
+    "location": "Bibione VE",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "d60ca747-a516-46e2-8884-6d8501f5506b",
     "date": "2026-05-16",
     "name": "XV^ Mezza Maratona Capo d'Orlando",
     "location": "Capo D'orlando (ME)",
@@ -1017,7 +1017,7 @@
     "isInternational": false
   },
   {
-    "id": "963ca239-213d-4387-9c95-91d8993584ed",
+    "id": "c8240b6b-988a-4ac9-8067-8d70c2d11dcb",
     "date": "2026-05-16",
     "name": "XV^ Jesolo Moonlight Half Marathon",
     "location": "Jesolo (VE)",
@@ -1026,7 +1026,7 @@
     "isInternational": false
   },
   {
-    "id": "b6565809-a3bd-4443-9dfa-be5b1d16eae9",
+    "id": "13e361fa-173f-434e-aeb6-2c8856cf1369",
     "date": "2026-05-17",
     "name": "XI^ Maratonina del Mare - Pescara Half Marathon",
     "location": "Pescara (PE)",
@@ -1035,7 +1035,7 @@
     "isInternational": false
   },
   {
-    "id": "e648c036-8564-4a58-a125-bc75f84965eb",
+    "id": "41791e4f-d0d7-4fa6-9674-e4334f470c4f",
     "date": "2026-05-17",
     "name": "VIII^ Omphalos Half-Marathon",
     "location": "Mondolfo (PU)",
@@ -1044,16 +1044,7 @@
     "isInternational": false
   },
   {
-    "id": "00bf99f3-6054-4983-9a00-26f9e4426a5c",
-    "date": "2026-05-17",
-    "name": "XXIX^ Mezza Maratona del Naviglio",
-    "location": "Cernusco Sul Naviglio (MI)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "de18631e-cdb8-4578-b72a-ca1672cb214f",
+    "id": "becf99e7-d7ea-4807-b491-1a6c953130ee",
     "date": "2026-05-17",
     "name": "III^ Straforlì Run in the City",
     "location": "Forlì (FC)",
@@ -1062,7 +1053,16 @@
     "isInternational": false
   },
   {
-    "id": "f9167026-6d94-405b-b8b7-a13e6be5a027",
+    "id": "982ade20-ea5f-4722-9db4-653292881489",
+    "date": "2026-05-17",
+    "name": "XXIX^ Mezza Maratona del Naviglio",
+    "location": "Cernusco Sul Naviglio (MI)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "0d1e5ce0-83e9-49e4-9f83-e9686cbd6a15",
     "date": "2026-05-30",
     "name": "VII^ Maratonina dei Laghi",
     "location": "Bellaria-igea Marina (RN)",
@@ -1071,7 +1071,7 @@
     "isInternational": false
   },
   {
-    "id": "f3a3d138-f055-4e54-9984-be9c61a41f76",
+    "id": "11dea94d-b6ef-4914-9820-a0b4040cba8d",
     "date": "2026-05-31",
     "name": "XII^ Mezza Maratona di Ostuni",
     "location": "Ostuni (BR)",
@@ -1080,16 +1080,7 @@
     "isInternational": false
   },
   {
-    "id": "8400e4c0-38a9-4dc4-9493-678a0c1a6a2a",
-    "date": "2026-05-31",
-    "name": "III^ Mezza Maratona della Memoria",
-    "location": "Palermo (PA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "1a23efa8-0706-46db-92fb-1bca8002dba8",
+    "id": "97c8759b-6148-4233-be95-175fb603dd72",
     "date": "2026-05-31",
     "name": "Annullata - IV^ Aosta 21K Half Marathon",
     "location": "Aosta (AO)",
@@ -1098,7 +1089,16 @@
     "isInternational": false
   },
   {
-    "id": "88f3904a-cb0a-4f3c-8275-8518c5f8b268",
+    "id": "8f8afb40-b25a-4df0-a006-bb4a22f450f8",
+    "date": "2026-05-31",
+    "name": "III^ Mezza Maratona della Memoria",
+    "location": "Palermo (PA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "be774fa4-0d7f-4b46-b6cf-d2f3c2dee81d",
     "date": "2026-06-02",
     "name": "II^ Lago d'Iseo Half Marathon",
     "location": "Pisogne (BS)",
@@ -1107,7 +1107,7 @@
     "isInternational": false
   },
   {
-    "id": "c3d3ce33-354a-4b30-8eed-b027d980f6e5",
+    "id": "7db99081-9959-4da8-9dd1-5df2be17eaf7",
     "date": "2026-06-07",
     "name": "II^ Maratonina Partanna - Selinunte. Dal Castello Grifeo al Tempio di Hera",
     "location": "Partanna (TP)",
@@ -1116,7 +1116,7 @@
     "isInternational": false
   },
   {
-    "id": "b5cd4f83-927f-4fa2-83b8-0b5e29f9b875",
+    "id": "6fecfa9a-ad20-46de-ae4b-6083933a1778",
     "date": "2026-06-20",
     "name": "X^ Run For The Whale",
     "location": "Sanremo (IM)",
@@ -1125,7 +1125,7 @@
     "isInternational": false
   },
   {
-    "id": "8134ebc3-0222-458d-98bd-c29159ddc425",
+    "id": "0c45499c-add1-45ca-aae1-8b26261452d4",
     "date": "2026-06-26",
     "name": "II^ Run the Night \"Karhu x CDF\"",
     "location": "Cuneo (CN)",
@@ -1134,7 +1134,7 @@
     "isInternational": false
   },
   {
-    "id": "849db5c0-5c85-44f5-9d99-6b2082a4ed06",
+    "id": "0b93671d-26bf-477a-86b5-a4458bff3a48",
     "date": "2026-09-13",
     "name": "V^ Guastalla Half Marathon",
     "location": "Guastalla (RE)",
@@ -1143,25 +1143,7 @@
     "isInternational": false
   },
   {
-    "id": "e8e5268d-1e1a-4829-9eae-e3533a8b19b0",
-    "date": "2026-09-13",
-    "name": "VI^ Dolomitica Run Half Marathon Val Rendena",
-    "location": "Pinzolo (TN)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "e360f852-faf0-4bbb-b79a-e59ee85bd1a8",
-    "date": "2026-09-13",
-    "name": "XXVIII^ Parma Mezza Maratona",
-    "location": "Parma (PR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "4f4be962-d23e-42d3-b711-05b6931c8399",
+    "id": "54a33470-29cd-422c-a07d-19793fe497c7",
     "date": "2026-09-13",
     "name": "XV^ Mezza Maratona Alzheimer 2026",
     "location": "Cesenatico (FC)",
@@ -1170,7 +1152,25 @@
     "isInternational": false
   },
   {
-    "id": "da0f1f28-873c-4fea-a0b0-7e2f1bf7ad1a",
+    "id": "6283630b-a8db-4764-9fa7-00907ca31e9b",
+    "date": "2026-09-13",
+    "name": "XXVIII^ Parma Mezza Maratona",
+    "location": "Parma (PR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "ac8db9d1-d23e-4a42-a250-f1c1d738aace",
+    "date": "2026-09-13",
+    "name": "VI^ Dolomitica Run Half Marathon Val Rendena",
+    "location": "Pinzolo (TN)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "f7c34682-fdc9-4596-b4e9-391fdefdbb17",
     "date": "2026-09-20",
     "name": "I^ Maratonina di Cremona",
     "location": "Cremona (CR)",
@@ -1179,25 +1179,7 @@
     "isInternational": false
   },
   {
-    "id": "b448a0f7-b3db-45c2-927e-ae450145d6b6",
-    "date": "2026-09-20",
-    "name": "XLIII^ Mezza Maratona del Piceno Fermano",
-    "location": "Porto San Giorgio (FM)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "cf0a63ee-b99e-4913-8fef-84535eea2089",
-    "date": "2026-09-20",
-    "name": "XXVI^ Maratonina Citta' di Udine",
-    "location": "Udine (UD)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b78c9616-ac16-40e3-99b7-6ddf6cfe366b",
+    "id": "c145ebc8-5be5-4544-a2d1-8a80373513b4",
     "date": "2026-09-20",
     "name": "XVIII^ M6C 21KM",
     "location": "Villaverla (VI)",
@@ -1206,7 +1188,25 @@
     "isInternational": false
   },
   {
-    "id": "152d7406-cc0b-4577-8a81-9ce1c8c81826",
+    "id": "096d03ba-95ea-4ee3-96b3-5ba1b47947f3",
+    "date": "2026-09-20",
+    "name": "XLIII^ Mezza Maratona del Piceno Fermano",
+    "location": "Porto San Giorgio (FM)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "d6f11db8-2e18-4042-88b2-932ced490c8a",
+    "date": "2026-09-20",
+    "name": "XXVI^ Maratonina Citta' di Udine",
+    "location": "Udine (UD)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "f0de18f4-a9d5-4c32-aaea-3a1c055364f1",
     "date": "2026-09-20",
     "name": "IV^ Half Marathon Licata Citta' Di Mare",
     "location": "Licata (AG)",
@@ -1215,61 +1215,7 @@
     "isInternational": false
   },
   {
-    "id": "436d30d8-ff12-4d24-9299-11ce1835c7ec",
-    "date": "2026-09-27",
-    "name": "XVIII^ Agnolotto Half Marathon Fontaneto",
-    "location": "Novara (NO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "29a07b7d-829a-46dc-968e-5fbcbece23bd",
-    "date": "2026-09-27",
-    "name": "XXXI^ Mantova Half Marathon",
-    "location": "Mantova (MN)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "44ec0134-46a9-423c-a98b-a60f0f3d5f5f",
-    "date": "2026-09-27",
-    "name": "IV^ River Run Valtellina Half Marathon",
-    "location": "Sondrio (SO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "08a851f6-0b50-44f9-8496-d28f09091f30",
-    "date": "2026-09-27",
-    "name": "XVII^ Pantano Half Marathon",
-    "location": "Pignola (PZ)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "edd39788-1f65-402d-b837-05765934edaa",
-    "date": "2026-09-27",
-    "name": "XV^ Trento Half Marathon",
-    "location": "Trento (TN)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "37d8c056-ec7f-44d6-a0c0-ee8f07cccb74",
-    "date": "2026-09-27",
-    "name": "II^ Viterbo Half Marathon - Citta' dei Papi",
-    "location": "Viterbo (VT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "eeef312b-1e96-48f4-b389-ce204d4b54a3",
+    "id": "b0cebdbc-f827-45c4-aa22-07f1f3a15cf9",
     "date": "2026-09-27",
     "name": "IX^ Alghero Half Marathon",
     "location": "Alghero (SS)",
@@ -1278,16 +1224,25 @@
     "isInternational": false
   },
   {
-    "id": "6aa75c12-2611-4b00-b834-6c104194f691",
+    "id": "7d1140c1-fdf0-4e4e-bb62-08549924d668",
     "date": "2026-09-27",
-    "name": "Annullata - XX^ Maratonina Int.le dei Borghi Citta' di Pordenone 2026",
-    "location": "Pordenone (PN)",
+    "name": "XXXI^ Mantova Half Marathon",
+    "location": "Mantova (MN)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "7e6f16e9-2aa9-4d5b-ac8e-9421d33da922",
+    "id": "c1b70359-624f-4429-934d-e8f393e428f6",
+    "date": "2026-09-27",
+    "name": "XV^ Trento Half Marathon",
+    "location": "Trento (TN)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "9623724c-e44f-411f-91d6-e9444418fc0f",
     "date": "2026-09-27",
     "name": "LII^ Maratona del Mugello",
     "location": "Borgo San Lorenzo (FI)",
@@ -1296,70 +1251,52 @@
     "isInternational": false
   },
   {
-    "id": "f90a03f8-06c6-46a7-a6a4-c3eff57184ee",
-    "date": "2026-10-04",
-    "name": "II^ Halfmarathon Empoli",
-    "location": "Empoli (FI)",
+    "id": "efc0d100-4f05-4914-9380-4b86cc0abb58",
+    "date": "2026-09-27",
+    "name": "XVII^ Pantano Half Marathon",
+    "location": "Pignola (PZ)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "53e39153-8290-410b-a5c3-7b3a11363729",
-    "date": "2026-10-04",
-    "name": "XI^ Andersenrun La Mezza tra le Baie",
-    "location": "Sestri Levante (GE)",
+    "id": "f90d6ad2-cbf5-48a4-9b8b-282ea798f486",
+    "date": "2026-09-27",
+    "name": "II^ Viterbo Half Marathon - Citta' dei Papi",
+    "location": "Viterbo (VT)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "68ccf706-910b-4ba7-9f60-777fb0092a40",
-    "date": "2026-10-04",
-    "name": "III^ Overborders Half Marathon Lignano Sabbiadoro - Bibione",
-    "location": "Lignano Sabbiadoro (UD)",
+    "id": "dc4c8e42-5dce-4811-9984-209e06c5caed",
+    "date": "2026-09-27",
+    "name": "Annullata - XX^ Maratonina Int.le dei Borghi Citta' di Pordenone 2026",
+    "location": "Pordenone (PN)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "d64eec46-4b76-4804-9520-7e1789b095d6",
-    "date": "2026-10-04",
-    "name": "II^ 10K Marathon Empoli",
-    "location": "Empoli (FI)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "1b747821-82c7-47aa-a747-71601b276a01",
-    "date": "2026-10-04",
-    "name": "IV^ Tin Bota Romagna Half Marathon",
-    "location": "Forlì (FC)",
+    "id": "a91b75ca-831b-4a17-9437-a6df437bfec1",
+    "date": "2026-09-27",
+    "name": "IV^ River Run Valtellina Half Marathon",
+    "location": "Sondrio (SO)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "82f6409b-018d-4ad5-a477-074b10866cc1",
-    "date": "2026-10-04",
-    "name": "XI^ Telesia Half Marathon - Telesia 21K",
-    "location": "Telese Terme (BN)",
+    "id": "1067b023-928a-4293-b125-55cef645b5e7",
+    "date": "2026-09-27",
+    "name": "XVIII^ Agnolotto Half Marathon Fontaneto",
+    "location": "Novara (NO)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "50c64267-c9fa-4242-9784-ecf9d2e4ca9e",
-    "date": "2026-10-04",
-    "name": "XX^ Monza21",
-    "location": "Monza (MB)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "f5c37e82-2b3c-4a13-82f7-03cf899b9e09",
+    "id": "20f95477-d7f9-49f9-a9c5-a41bd0ba570c",
     "date": "2026-10-04",
     "name": "VIII^ Half Marathon Perla del Tirreno",
     "location": "Cefalu' PA",
@@ -1368,52 +1305,70 @@
     "isInternational": false
   },
   {
-    "id": "db8b82cc-d365-45ca-af5a-2f5c66971d4d",
-    "date": "2026-10-11",
-    "name": "XX^ Pisa Half Marathon",
-    "location": "Pisa (PI)",
+    "id": "1b884bd8-7f90-49f5-ae4f-fd9add2c9627",
+    "date": "2026-10-04",
+    "name": "II^ Halfmarathon Empoli",
+    "location": "Empoli (FI)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "7e81e758-ad0a-4a52-84a1-00756ff30fe0",
-    "date": "2026-10-11",
-    "name": "Annullata - XXXIX^ Happy Run In PSE (km 21,0975)",
-    "location": "Porto Sant'elpidio (FM)",
+    "id": "dd2043a9-0938-43a7-98e0-16eb0ee2bf71",
+    "date": "2026-10-04",
+    "name": "XX^ Monza21",
+    "location": "Monza (MB)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "9f7e8f14-a315-46c5-aed7-1629da936c2b",
-    "date": "2026-10-11",
-    "name": "XVII^ GO&GO Half Marathon - Maratonina Transfrontaliera Citta' di Gorizia",
-    "location": "Gorizia (GO)",
+    "id": "a663c57d-da22-4d5d-b915-66ab4864d5eb",
+    "date": "2026-10-04",
+    "name": "III^ Overborders Half Marathon Lignano Sabbiadoro - Bibione",
+    "location": "Lignano Sabbiadoro (UD)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "f0ff63f6-5928-4511-83d2-5cda5492482c",
-    "date": "2026-10-11",
-    "name": "XII^ La Mezza di Treviso",
-    "location": "Treviso (TV)",
+    "id": "cfa8e244-be85-4b19-af5f-cf159eba63a2",
+    "date": "2026-10-04",
+    "name": "IV^ Tin Bota Romagna Half Marathon",
+    "location": "Forlì (FC)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "3345e306-ae94-4b00-9a50-d8b5a43f248a",
-    "date": "2026-10-11",
-    "name": "CAMPIONATI MONDIALI MASTER DI MARATONA",
-    "location": "Zagabria --",
+    "id": "044e1d0b-4a9b-44e4-a42a-2f0e5844643d",
+    "date": "2026-10-04",
+    "name": "XI^ Telesia Half Marathon - Telesia 21K",
+    "location": "Telese Terme (BN)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "a177c7b7-2545-4c47-8fd7-9526912ebf8b",
+    "date": "2026-10-04",
+    "name": "XI^ Andersenrun La Mezza tra le Baie",
+    "location": "Sestri Levante (GE)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "01228e63-9f65-42ad-a8c3-4df033792600",
+    "date": "2026-10-04",
+    "name": "II^ 10K Marathon Empoli",
+    "location": "Empoli (FI)",
     "type": "Maratona",
     "status": "Confermata",
-    "isInternational": true
+    "isInternational": false
   },
   {
-    "id": "fb9ba832-827d-40b4-b7f6-714770347fd4",
+    "id": "b89259a3-fb6e-4517-adde-512f303ddd3f",
     "date": "2026-10-11",
     "name": "Annullata - I^ La Mezza dello Stretto",
     "location": "Messina (ME)",
@@ -1422,34 +1377,7 @@
     "isInternational": false
   },
   {
-    "id": "405a5d34-ea9a-4cc6-a682-bd4d35fde538",
-    "date": "2026-10-11",
-    "name": "XIV^ Una Corsa da Re 21km",
-    "location": "Venaria Reale (TO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "894719b4-721a-4904-92d9-b4d9fa66a4f8",
-    "date": "2026-10-11",
-    "name": "II^ Maratona Reale",
-    "location": "Venaria Reale (TO)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "ddf71e5a-41be-4aad-b7c3-44fdd9d0fb5f",
-    "date": "2026-10-11",
-    "name": "XXII^ Corripavia Half Marathon",
-    "location": "Pavia (PV)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "9767c973-d854-4a45-9dff-e751f357cac7",
+    "id": "659616be-a516-48df-a3af-0f3fe016e0e1",
     "date": "2026-10-11",
     "name": "XIII^ Io21Zero97 - La Bella Corsa di Walter",
     "location": "Darfo Boario Terme (BS)",
@@ -1458,7 +1386,79 @@
     "isInternational": false
   },
   {
-    "id": "4739b051-f063-47aa-9d86-65698cb3043c",
+    "id": "5a4c1d1b-a7c5-4fcb-bf5f-092ccdf3134c",
+    "date": "2026-10-11",
+    "name": "II^ Maratona Reale",
+    "location": "Venaria Reale (TO)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "73b3aff0-fde9-48a2-ba2c-b69f003ee1d7",
+    "date": "2026-10-11",
+    "name": "XIV^ Una Corsa da Re 21km",
+    "location": "Venaria Reale (TO)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "68ccb431-6242-4ccd-aed0-34c41e7a140d",
+    "date": "2026-10-11",
+    "name": "XX^ Pisa Half Marathon",
+    "location": "Pisa (PI)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "abc3b6c5-e610-46c6-9796-c74486f9d3ce",
+    "date": "2026-10-11",
+    "name": "XXII^ Corripavia Half Marathon",
+    "location": "Pavia (PV)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "c2b749a9-4665-4d52-87d1-3d48acc1a169",
+    "date": "2026-10-11",
+    "name": "Annullata - XXXIX^ Happy Run In PSE (km 21,0975)",
+    "location": "Porto Sant'elpidio (FM)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "62aa2f2a-9ade-406a-9f49-849de6837416",
+    "date": "2026-10-11",
+    "name": "XVII^ GO&GO Half Marathon - Maratonina Transfrontaliera Citta' di Gorizia",
+    "location": "Gorizia (GO)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "19b159fe-17e5-4384-a0b2-e1d2738e71f5",
+    "date": "2026-10-11",
+    "name": "XII^ La Mezza di Treviso",
+    "location": "Treviso (TV)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "fe52c01d-edcf-438e-856d-8374e4aaab14",
+    "date": "2026-10-11",
+    "name": "CAMPIONATI MONDIALI MASTER DI MARATONA",
+    "location": "Zagabria --",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": true
+  },
+  {
+    "id": "453f2be4-cc83-4e56-b49d-08513f043d1e",
     "date": "2026-10-11",
     "name": "XVI^ Tranincorsa",
     "location": "Trani (BT)",
@@ -1467,52 +1467,7 @@
     "isInternational": false
   },
   {
-    "id": "18452e88-f948-4b91-bd74-0221394e8314",
-    "date": "2026-10-18",
-    "name": "XIII^ Palermo International Half Marathon",
-    "location": "Palermo (PA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "82360046-3ac1-4ce5-b670-beeae73d5411",
-    "date": "2026-10-18",
-    "name": "V^ Meda Urban Race",
-    "location": "Meda (MB)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "39fe640e-9196-4fd6-b939-1683d2e395a2",
-    "date": "2026-10-18",
-    "name": "VI^ Neapolis Marathon",
-    "location": "Napoli (NA)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "8a8c4588-e7a7-460a-9ffe-0ea5cb640486",
-    "date": "2026-10-18",
-    "name": "XVII^ Mezza Maratona della Ceramica Citta' di Assemini (km 10)",
-    "location": "Assemini (CA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "01e4d882-b221-4e31-9044-c8cacaabff29",
-    "date": "2026-10-18",
-    "name": "VI^ Neapolis Half Marathon",
-    "location": "Napoli (NA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "bd74bc4a-16ed-4e3c-be11-2d49561ba5ce",
+    "id": "c6b6d4d8-c7f3-4d04-a921-0375550c0436",
     "date": "2026-10-18",
     "name": "X^ Parma Marathon (km 10)",
     "location": "Parma (PR)",
@@ -1521,34 +1476,25 @@
     "isInternational": false
   },
   {
-    "id": "81da3f55-6b77-49fc-956a-41fb13ba756a",
+    "id": "df8d0756-2be5-4ad2-9dba-0d1e34776e59",
     "date": "2026-10-18",
-    "name": "XVII^ Mezza Maratona della Ceramica Citta' di Assemini",
+    "name": "XIII^ Palermo International Half Marathon",
+    "location": "Palermo (PA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "048cca5a-cbf5-4802-9342-d36449c1bea9",
+    "date": "2026-10-18",
+    "name": "XVII^ Mezza Maratona della Ceramica Citta' di Assemini (km 10)",
     "location": "Assemini (CA)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "2ac265d2-78c1-4c00-aa08-7edce77a4123",
-    "date": "2026-10-18",
-    "name": "X^ Parma Marathon",
-    "location": "Parma (PR)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "93610bd3-799b-41b8-b697-345fe4f35a11",
-    "date": "2026-10-18",
-    "name": "Annullata - XXV^ Mezza Maratona di Cremona",
-    "location": "Cremona (CR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "a792e648-23c5-44b3-9416-f7d51de76e25",
+    "id": "066ccf81-3e6b-437c-af48-cce1c78dd0c1",
     "date": "2026-10-18",
     "name": "III^ Rome Half Marathon",
     "location": "Roma RM",
@@ -1557,7 +1503,16 @@
     "isInternational": false
   },
   {
-    "id": "03a067c8-7c07-46d4-aeb3-70c50aef6840",
+    "id": "3e07cf89-f0f1-4b1a-9a4b-c9df319bd9fb",
+    "date": "2026-10-18",
+    "name": "V^ Meda Urban Race",
+    "location": "Meda (MB)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "c25f3c8c-de2f-4d6d-a6b0-5b7fd1b704eb",
     "date": "2026-10-18",
     "name": "I^ APUANIA - Nessuno Resta Indietro",
     "location": "Massa (MS)",
@@ -1566,7 +1521,52 @@
     "isInternational": false
   },
   {
-    "id": "a50f395c-86ce-4505-bc46-286ca663db91",
+    "id": "042454ad-e4cc-4b60-aea8-929d03447253",
+    "date": "2026-10-18",
+    "name": "XVII^ Mezza Maratona della Ceramica Citta' di Assemini",
+    "location": "Assemini (CA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "4c3ad57e-6903-49e8-b5d8-d404bb996cae",
+    "date": "2026-10-18",
+    "name": "X^ Parma Marathon",
+    "location": "Parma (PR)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "06eb89e8-ddb0-4043-9b4d-8f7fd637a398",
+    "date": "2026-10-18",
+    "name": "VI^ Neapolis Half Marathon",
+    "location": "Napoli (NA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "ee02436b-26c0-43ae-b574-c9a40330a02b",
+    "date": "2026-10-18",
+    "name": "VI^ Neapolis Marathon",
+    "location": "Napoli (NA)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "06dab249-be93-43a7-b4ac-01a39e3b3b09",
+    "date": "2026-10-18",
+    "name": "Annullata - XXV^ Mezza Maratona di Cremona",
+    "location": "Cremona (CR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "7d383e69-d9d7-45df-ad37-a8fbdf2f7b81",
     "date": "2026-10-25",
     "name": "XI^ Laus Half Marathon",
     "location": "Lodi (LO)",
@@ -1575,16 +1575,7 @@
     "isInternational": false
   },
   {
-    "id": "30d76c71-1974-47f9-8cd5-64cd95390ef1",
-    "date": "2026-10-25",
-    "name": "XXXI^ Strasalerno Half Marathon",
-    "location": "Salerno (SA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "1fa78c39-c256-45ca-83ab-dc1f8b772ecb",
+    "id": "44837e4e-7ae3-44df-9d30-1fd01096efde",
     "date": "2026-10-25",
     "name": "IV^ Costa dei Trabocchi BCC Half Marathon",
     "location": "Fossacesia (CH)",
@@ -1593,25 +1584,7 @@
     "isInternational": false
   },
   {
-    "id": "c6fe3c1d-a6bb-4ba4-92e5-e150914731ba",
-    "date": "2026-10-25",
-    "name": "XL^ Venicemarathon",
-    "location": "Venezia (VE)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b994cdce-5e89-4e45-b73c-c4d65fdaa0d1",
-    "date": "2026-10-25",
-    "name": "V^ Venice Half Marathon",
-    "location": "Venezia (VE)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b49a78f7-88fd-4efc-9e12-90f3a23df6e7",
+    "id": "2b3b9dea-0b0f-44e6-b4f0-5fa2a4476d33",
     "date": "2026-10-25",
     "name": "XXVII^ Maratonina Citta' di Arezzo",
     "location": "Arezzo (AR)",
@@ -1620,7 +1593,34 @@
     "isInternational": false
   },
   {
-    "id": "f4261a6a-80b3-4863-8608-1044f73ab06a",
+    "id": "7f005fe8-d0e5-4482-be92-e716baa306db",
+    "date": "2026-10-25",
+    "name": "XXXI^ Strasalerno Half Marathon",
+    "location": "Salerno (SA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "22527ac8-51cf-4828-9e9a-799d6941b97d",
+    "date": "2026-10-25",
+    "name": "XL^ Venicemarathon",
+    "location": "Venezia (VE)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "a1b9fb1d-5f4e-4607-aed4-57d6d6a14b9b",
+    "date": "2026-10-25",
+    "name": "V^ Venice Half Marathon",
+    "location": "Venezia (VE)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "236b7f0c-f0e1-4857-8b18-629452fe277a",
     "date": "2026-10-25",
     "name": "Annullata - X^ Mezza Maratona di Ascoli",
     "location": "Ascoli Piceno (AP)",
@@ -1629,16 +1629,7 @@
     "isInternational": false
   },
   {
-    "id": "c0b2d2ce-1cd6-43e6-a193-28b5e2f796e2",
-    "date": "2026-10-25",
-    "name": "XIV^ Maratonina Blu Jonio",
-    "location": "Riposto (CT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "9c6dc531-a133-428e-b6d5-679e1d4202d4",
+    "id": "fb561f50-0e27-4e44-b521-8c21aeabc9c7",
     "date": "2026-10-25",
     "name": "VI^ Varese City Run",
     "location": "Varese (VA)",
@@ -1647,7 +1638,7 @@
     "isInternational": false
   },
   {
-    "id": "8e466e21-d777-41d2-bb20-2c542e4138bb",
+    "id": "ae2c6a19-ae40-47dc-983a-4f2ffb283086",
     "date": "2026-10-25",
     "name": "XI^ Mezza e Dieci che Vale",
     "location": "Torino (TO)",
@@ -1656,16 +1647,16 @@
     "isInternational": false
   },
   {
-    "id": "517e04c8-132a-4fbf-95e7-0a42cdf8ded3",
-    "date": "2026-11-01",
-    "name": "III^ Egnazia Half Marathon",
-    "location": "Savelletri Di Fasano BR",
+    "id": "0d6c9625-468b-455b-9db2-bcb5609c0249",
+    "date": "2026-10-25",
+    "name": "XIV^ Maratonina Blu Jonio",
+    "location": "Riposto (CT)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "9d41dab8-5820-4556-ad9a-92d9b69ed8fb",
+    "id": "d4896ab9-0820-4215-b175-433598721b08",
     "date": "2026-11-01",
     "name": "XII^ Mezza Maratona \"Citta' di Foligno\"",
     "location": "Foligno (PG)",
@@ -1674,7 +1665,7 @@
     "isInternational": false
   },
   {
-    "id": "4f1d15b2-d9c8-4f5f-b04a-67bcdd6aeb60",
+    "id": "b7043f74-f1ad-4ccc-929e-49f14a2229e8",
     "date": "2026-11-01",
     "name": "XVIII^ Padenghe Half Marathon",
     "location": "Padenghe Sul Garda (BS)",
@@ -1683,115 +1674,16 @@
     "isInternational": false
   },
   {
-    "id": "fde913b6-cb46-468c-802d-3d4dc8746103",
-    "date": "2026-11-08",
-    "name": "XLVIII^ Strataranto Half Marathon del Mediterraneo",
-    "location": "Taranto (TA)",
+    "id": "d647d816-07cf-4f8f-abdc-f00b66d8c5b4",
+    "date": "2026-11-01",
+    "name": "III^ Egnazia Half Marathon",
+    "location": "Savelletri Di Fasano BR",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "3b09336a-5a51-4299-948c-aba63e031e3b",
-    "date": "2026-11-08",
-    "name": "CAMPIONATO ITALIANO INDIVIDUALE MASTER di MARATONA",
-    "location": "Ravenna (RA)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "db89c3e7-4721-433a-a249-9faf7a150c7d",
-    "date": "2026-11-08",
-    "name": "XXVII^ Maratona di Ravenna Citta' d'Arte",
-    "location": "Ravenna (RA)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "c2cd1751-da8a-4d19-8006-d40e73bc4e8a",
-    "date": "2026-11-08",
-    "name": "IV^ Co.Ro. Half Marathon",
-    "location": "Corigliano-rossano CS",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "2b7b5fb9-daa6-4c33-b7f3-7adebe389438",
-    "date": "2026-11-08",
-    "name": "XIV^ Ravenna Half Marathon",
-    "location": "Ravenna (RA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "aa5eec42-e32e-40dd-80d0-53129cc5005c",
-    "date": "2026-11-08",
-    "name": "XV^ Lago Maggiore Marathon - 10 km",
-    "location": "Verbania (VB)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "3ab535a5-2870-4261-9bf9-d671fa29d2dc",
-    "date": "2026-11-08",
-    "name": "XV^ Lago Maggiore Marathon - Maratona",
-    "location": "Verbania (VB)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "49fa3882-af13-4cd6-be1b-4b6747e6017c",
-    "date": "2026-11-08",
-    "name": "XXXIII^ Maratonina Citta' di Busto Arsizio",
-    "location": "Busto Arsizio (VA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "0059974a-0eed-4cb4-90e2-99dde344430d",
-    "date": "2026-11-08",
-    "name": "XV^ Lago Maggiore Marathon - 33 km",
-    "location": "Verbania (VB)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "92617f7f-e261-448b-91b8-a766da831997",
-    "date": "2026-11-08",
-    "name": "Annullata - II^ Nuraghes Marathon Sardinia",
-    "location": "Oristano (OR)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "e212744b-0e3a-444a-8a0d-170b9b1ea471",
-    "date": "2026-11-08",
-    "name": "XX^ Maratonina Citta' di Crema",
-    "location": "Crema (CR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "41d02ac5-728f-497c-ad3e-c018be8e962f",
-    "date": "2026-11-08",
-    "name": "I^ La Mezza del Borgo",
-    "location": "Noto (SR)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "6d72c8a5-8953-46c7-9878-f28fb8d7b73f",
+    "id": "16c91a8a-e426-4a71-8ce0-4b8451b78ac6",
     "date": "2026-11-08",
     "name": "Annullata - II^ Lumia Half Marathon",
     "location": "Avola (SR)",
@@ -1800,7 +1692,34 @@
     "isInternational": false
   },
   {
-    "id": "105973fb-a84e-4fc7-8da2-ffb1a291ad14",
+    "id": "4e15853f-5515-4ec8-a6da-8c1c7776ae84",
+    "date": "2026-11-08",
+    "name": "I^ La Mezza del Borgo",
+    "location": "Noto (SR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "531a7d5b-58c0-44a1-b08b-ed0ebebca18f",
+    "date": "2026-11-08",
+    "name": "XLVIII^ Strataranto Half Marathon del Mediterraneo",
+    "location": "Taranto (TA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "2ff58efb-07c9-4638-a3ea-293e8d24df68",
+    "date": "2026-11-08",
+    "name": "XX^ Maratonina Citta' di Crema",
+    "location": "Crema (CR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "1464881d-1e3f-4285-b721-98da02e9e18c",
     "date": "2026-11-08",
     "name": "XV^ Lago Maggiore Marathon - Mezza Maratona",
     "location": "Verbania (VB)",
@@ -1809,43 +1728,88 @@
     "isInternational": false
   },
   {
-    "id": "22666cde-8d13-437f-8ebe-926e23c1552b",
-    "date": "2026-11-15",
-    "name": "II^ Due Mari Marathon",
-    "location": "Taranto (TA)",
+    "id": "e8cf832d-edb4-4900-9531-b52c55ebe351",
+    "date": "2026-11-08",
+    "name": "CAMPIONATO ITALIANO INDIVIDUALE MASTER di MARATONA",
+    "location": "Ravenna (RA)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "7b162660-fd36-4649-bd4e-76cab62026e4",
-    "date": "2026-11-15",
-    "name": "XII^ Savona International Half Marathon",
-    "location": "Savona (SV)",
+    "id": "bfa18c4c-de21-4269-aac4-5a6b0272f0b0",
+    "date": "2026-11-08",
+    "name": "XV^ Lago Maggiore Marathon - Maratona",
+    "location": "Verbania (VB)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "9e86411d-d142-4ed6-9bd3-1e3c45fe1f09",
+    "date": "2026-11-08",
+    "name": "XV^ Lago Maggiore Marathon - 33 km",
+    "location": "Verbania (VB)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "9f6382bb-e277-4e17-b360-0b509bd8be07",
+    "date": "2026-11-08",
+    "name": "XV^ Lago Maggiore Marathon - 10 km",
+    "location": "Verbania (VB)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "d3698860-e933-421c-b1da-5c015234ea47",
+    "date": "2026-11-08",
+    "name": "XXXIII^ Maratonina Citta' di Busto Arsizio",
+    "location": "Busto Arsizio (VA)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "41c765b8-1391-4b51-a395-d646cd8ab071",
-    "date": "2026-11-15",
-    "name": "XXXI^ Mezza Maratona Citta' di Palermo",
-    "location": "Palermo (PA)",
+    "id": "1b8de8d3-d2b4-495b-80ac-e3507ca9fac3",
+    "date": "2026-11-08",
+    "name": "XXVII^ Maratona di Ravenna Citta' d'Arte",
+    "location": "Ravenna (RA)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "493a37e5-a0fa-417c-b0a8-6bc3cafe3305",
+    "date": "2026-11-08",
+    "name": "Annullata - II^ Nuraghes Marathon Sardinia",
+    "location": "Oristano (OR)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "d7bc74d5-cdbe-4c61-a089-9c686eb62777",
+    "date": "2026-11-08",
+    "name": "IV^ Co.Ro. Half Marathon",
+    "location": "Corigliano-rossano CS",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "86586932-4581-4aea-8a4e-5839b0a191aa",
-    "date": "2026-11-15",
-    "name": "XX^ Mezza Maratona Terre d'Acqua Citta' di Trino",
-    "location": "Trino (VC)",
+    "id": "a61b02fd-7a4a-490b-a08a-9d0256e6431c",
+    "date": "2026-11-08",
+    "name": "XIV^ Ravenna Half Marathon",
+    "location": "Ravenna (RA)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "47823b80-a6d3-47d7-ab60-a7c0b7005105",
+    "id": "aa6aa74b-0bbd-4e46-9035-c64984f3a909",
     "date": "2026-11-15",
     "name": "VII^ Mezza Maratona della Grecia Salentina",
     "location": "Calimera (LE)",
@@ -1854,7 +1818,16 @@
     "isInternational": false
   },
   {
-    "id": "ade88c95-a347-4433-a9fb-8f586ef723d2",
+    "id": "bcf57451-aa5f-4896-a843-bf53257408ef",
+    "date": "2026-11-15",
+    "name": "XX^ Mezza Maratona Terre d'Acqua Citta' di Trino",
+    "location": "Trino (VC)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "55853334-5fcf-404c-ba27-2243ed22aaac",
     "date": "2026-11-15",
     "name": "Annullata - VII^ Maratona della Grecìa Salentina",
     "location": "Calimera (LE)",
@@ -1863,16 +1836,16 @@
     "isInternational": false
   },
   {
-    "id": "2fc53189-99c7-4e0d-9b0b-e374829deb29",
+    "id": "4f3bd0f8-04f4-4fd1-abba-f51381aa5c81",
     "date": "2026-11-15",
-    "name": "XIII^ Verona Run Halfmarathon",
-    "location": "Verona (VR)",
-    "type": "Mezza Maratona",
+    "name": "II^ Due Mari Marathon",
+    "location": "Taranto (TA)",
+    "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "a6a8556c-1a63-45d3-9bb4-e8d2aeda071a",
+    "id": "c8202fa7-9255-423b-9dc9-cebb616f97f0",
     "date": "2026-11-15",
     "name": "XXV^ Verona Run Marathon",
     "location": "Verona (VR)",
@@ -1881,7 +1854,7 @@
     "isInternational": false
   },
   {
-    "id": "a9ccf2f8-0d41-4302-97c0-03a4decbde0e",
+    "id": "dc43d96a-45c5-416e-9b71-a7833eed0f7d",
     "date": "2026-11-15",
     "name": "XXXI^ Straffetta Maratona Citta' di Palermo 4X10.5",
     "location": "Palermo (PA)",
@@ -1890,7 +1863,25 @@
     "isInternational": false
   },
   {
-    "id": "83b404e6-dbd1-4e95-ad5e-cba775669b5f",
+    "id": "13a0c802-e7a0-4a5c-83b4-7682da09cca3",
+    "date": "2026-11-15",
+    "name": "XXXI^ Mezza Maratona Citta' di Palermo",
+    "location": "Palermo (PA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "3f91fb54-a14a-491d-b615-80d0c99f830c",
+    "date": "2026-11-15",
+    "name": "XII^ Savona International Half Marathon",
+    "location": "Savona (SV)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "b2bfc8bc-82b9-4a32-9ada-f6c82cc74168",
     "date": "2026-11-15",
     "name": "XXXI^ Maratona Citta' di Palermo",
     "location": "Palermo (PA)",
@@ -1899,7 +1890,16 @@
     "isInternational": false
   },
   {
-    "id": "4ec4d651-749c-40f4-89d3-66b312f67a12",
+    "id": "94eec2a5-4c40-479a-8b85-8a46dfa222cc",
+    "date": "2026-11-15",
+    "name": "XIII^ Verona Run Halfmarathon",
+    "location": "Verona (VR)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "6473fc82-7598-4f49-bf87-8e4efcf9d23f",
     "date": "2026-11-21",
     "name": "XII^ Mezza Maratona Int.le Citta' di Caserta \"Reggia-Reggia\"",
     "location": "Caserta (CE)",
@@ -1908,70 +1908,7 @@
     "isInternational": false
   },
   {
-    "id": "85a39c18-71ec-48a9-bee2-bfb9bdd1c752",
-    "date": "2026-11-22",
-    "name": "XXVIII^ Maratonina Citta' di Uta",
-    "location": "Uta (CA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "29c6e339-ed2a-4ceb-81ac-523bb9f50ba5",
-    "date": "2026-11-22",
-    "name": "VII^ Maratonina di San Biagio",
-    "location": "San Biagio Di Callalta (TV)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "03f77d05-6e1c-4f18-818a-32365ed3f892",
-    "date": "2026-11-22",
-    "name": "IX^ Half Marathon Riviera Palme",
-    "location": "Grottammare (AP)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "606500e0-a7a1-4d43-9ba9-d8f57f2efa31",
-    "date": "2026-11-22",
-    "name": "III^ BCC Brescia Park Run",
-    "location": "Brescia (BS)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "96b5a2e3-6920-4617-9a9c-093bd470d757",
-    "date": "2026-11-22",
-    "name": "II^ 21k San Francesco Marathon",
-    "location": "Assisi (PG)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "35c6f1d9-0621-4592-93a1-39e20cf9a450",
-    "date": "2026-11-22",
-    "name": "IX^ Milano21",
-    "location": "Milano (MI)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "d04497c3-6bdf-4c2c-8f3a-02217e68f4b8",
-    "date": "2026-11-22",
-    "name": "10K San Francesco Marathon",
-    "location": "Assisi (PG)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "01ec1446-95b9-4211-8efb-5dd44753ee14",
+    "id": "05f5a890-db5e-4104-966b-26fdc2abfe4b",
     "date": "2026-11-22",
     "name": "III^ San Francesco Marathon 2026",
     "location": "Assisi (PG)",
@@ -1980,34 +1917,70 @@
     "isInternational": false
   },
   {
-    "id": "5b6fc16a-8c94-4810-91cf-2969ecb2318f",
-    "date": "2026-11-29",
-    "name": "VII^ La Michettiana Running",
-    "location": "Francavilla La Mare CH",
+    "id": "052d5f69-e0f2-4d5e-aefb-25af6d66c8e8",
+    "date": "2026-11-22",
+    "name": "II^ 21k San Francesco Marathon",
+    "location": "Assisi (PG)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "cdc57717-d09b-4c58-8742-331aca9c334a",
-    "date": "2026-11-29",
-    "name": "XLII^ ESTRA Firenze Marathon",
-    "location": "Firenze (FI)",
+    "id": "5c13c0d4-1895-4cf6-a1d8-eea71193969c",
+    "date": "2026-11-22",
+    "name": "IX^ Half Marathon Riviera Palme",
+    "location": "Grottammare (AP)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "c870abd3-ab9b-410d-ae89-48626a8244fc",
+    "date": "2026-11-22",
+    "name": "VII^ Maratonina di San Biagio",
+    "location": "San Biagio Di Callalta (TV)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "1e0111c5-123d-4501-a2b4-1d138bedc537",
+    "date": "2026-11-22",
+    "name": "10K San Francesco Marathon",
+    "location": "Assisi (PG)",
     "type": "Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "d871a88f-f3a5-46b0-90cb-0a4bd28cf372",
-    "date": "2026-11-29",
-    "name": "XXIII^ Half Marathon Mazara",
-    "location": "Mazara Del Vallo (TP)",
+    "id": "c4a1f9e3-eecd-43da-9267-8c5da439452f",
+    "date": "2026-11-22",
+    "name": "IX^ Milano21",
+    "location": "Milano (MI)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "44e10d21-0828-4bfc-9149-c264e8a60c8e",
+    "id": "2b39bb27-4553-4052-92fb-b3e77eb13516",
+    "date": "2026-11-22",
+    "name": "III^ BCC Brescia Park Run",
+    "location": "Brescia (BS)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "a0f85999-3965-4f29-941e-0db9f266ffcb",
+    "date": "2026-11-22",
+    "name": "XXVIII^ Maratonina Citta' di Uta",
+    "location": "Uta (CA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "bb93e7cd-a878-4c23-a189-4a24f3a1940b",
     "date": "2026-11-29",
     "name": "XXIII^ Fiumicino Half Marathon",
     "location": "Fiumicino (RM)",
@@ -2016,25 +1989,7 @@
     "isInternational": false
   },
   {
-    "id": "267bbe33-bfaf-4169-bd99-8fd6b749b113",
-    "date": "2026-11-29",
-    "name": "VI^ Torino City Half Marathon",
-    "location": "Torino (TO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "9edc9bd8-5d98-4a01-afd2-1d46a31fc8f5",
-    "date": "2026-11-29",
-    "name": "XXIV^ Mezza Maratona \"Citta' di Palmanova\"",
-    "location": "Palmanova (UD)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "81b35d6e-fdee-49ca-89b3-2202f9a054c8",
+    "id": "da3a3799-0c92-4f99-b52a-57fbf1871a87",
     "date": "2026-11-29",
     "name": "III^ 10K Firenze Marathon",
     "location": "Firenze (FI)",
@@ -2043,7 +1998,34 @@
     "isInternational": false
   },
   {
-    "id": "14390e80-16ab-4b4f-86a4-6ec423a4859a",
+    "id": "73afb7c2-3135-47c8-8b0a-a8fdb93ba418",
+    "date": "2026-11-29",
+    "name": "XXIII^ Half Marathon Mazara",
+    "location": "Mazara Del Vallo (TP)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "9ed80052-ab9e-443d-b259-e0a2f5ceeae2",
+    "date": "2026-11-29",
+    "name": "XLII^ ESTRA Firenze Marathon",
+    "location": "Firenze (FI)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "8ff3cb20-10d2-41e3-8355-0956b8e2885a",
+    "date": "2026-11-29",
+    "name": "VI^ Torino City Half Marathon",
+    "location": "Torino (TO)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "890bf2bc-64c4-4216-8995-e6dbf944af9e",
     "date": "2026-11-29",
     "name": "VI^ Torino City Marathon",
     "location": "Torino (TO)",
@@ -2052,16 +2034,25 @@
     "isInternational": false
   },
   {
-    "id": "81a407a0-a42c-4c1c-9b19-250983aa03e2",
-    "date": "2026-12-06",
-    "name": "I^ Mezza Maratona Citta' di Termini Imerese",
-    "location": "Termini Imerese (PA)",
+    "id": "78e9179d-4e86-4eee-826d-cc1a4d849a39",
+    "date": "2026-11-29",
+    "name": "XXIV^ Mezza Maratona \"Citta' di Palmanova\"",
+    "location": "Palmanova (UD)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
   },
   {
-    "id": "f34b1be9-0d8f-47c7-8cd2-e2ce091e27e1",
+    "id": "2513d1d4-2012-46fc-8132-0e16e02dbdd9",
+    "date": "2026-11-29",
+    "name": "VII^ La Michettiana Running",
+    "location": "Francavilla La Mare CH",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "4b35ce74-79f2-4290-97b1-5cce97874dcc",
     "date": "2026-12-06",
     "name": "XXV^ Maratona di Latina",
     "location": "Latina (LT)",
@@ -2070,16 +2061,7 @@
     "isInternational": false
   },
   {
-    "id": "6001885d-2bef-4ea0-a9ed-3bff8b8cf17c",
-    "date": "2026-12-06",
-    "name": "XVI^ Mezzamaratona Citta' di Monopoli",
-    "location": "Monopoli (BA)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "2982b8c6-3e36-48a7-a853-16d741dfbaad",
+    "id": "d332b5f9-08c5-4086-85f9-711b23101bac",
     "date": "2026-12-06",
     "name": "XV^ Como Lake Half Marathon",
     "location": "Como (CO)",
@@ -2088,16 +2070,7 @@
     "isInternational": false
   },
   {
-    "id": "301eb1c9-c203-4335-bb88-328705d1c9e4",
-    "date": "2026-12-06",
-    "name": "V^ La Sanremo International Half Marathon - La Mezza Maratona Int.le di Sanremo e della Riviera dei Fiori",
-    "location": "Sanremo (IM)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "f37f2db0-8f73-4ef9-b0d1-6bf264ead5fc",
+    "id": "99390350-4b7e-4a9b-903c-2cdaaf52edf1",
     "date": "2026-12-06",
     "name": "XI^ La Sanremo International Marathon - La Maratona Int.le di Sanremo e della Riviera dei Fiori",
     "location": "Sanremo (IM)",
@@ -2106,7 +2079,16 @@
     "isInternational": false
   },
   {
-    "id": "6827d184-4336-47ae-a351-8c09cf36bb2d",
+    "id": "489f2f78-1201-4b67-9ae2-196b8f44453d",
+    "date": "2026-12-06",
+    "name": "XVI^ Mezzamaratona Citta' di Monopoli",
+    "location": "Monopoli (BA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "1e247b2d-1338-4503-9e3e-1e485a680b52",
     "date": "2026-12-06",
     "name": "XVIII^ CagliariRespira'26, 18a Mezza Maratona Int.le Citta' di Cagliari",
     "location": "Cagliari (CA)",
@@ -2115,7 +2097,25 @@
     "isInternational": false
   },
   {
-    "id": "f88a7ac1-1649-4dbf-92e3-0f9fac3a3514",
+    "id": "01f68edf-9cee-49d3-88d5-7b7160f43f69",
+    "date": "2026-12-06",
+    "name": "I^ Mezza Maratona Citta' di Termini Imerese",
+    "location": "Termini Imerese (PA)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "75a94da6-2506-478f-ac6e-a1664baa469b",
+    "date": "2026-12-06",
+    "name": "V^ La Sanremo International Half Marathon - La Mezza Maratona Int.le di Sanremo e della Riviera dei Fiori",
+    "location": "Sanremo (IM)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "b3607645-4d5c-4469-b9fd-a19ad7ff635a",
     "date": "2026-12-08",
     "name": "XV^ Mezza Maratona \"Giuseppe Cerone\" Citta' di San Miniato",
     "location": "San Miniato (PI)",
@@ -2124,43 +2124,7 @@
     "isInternational": false
   },
   {
-    "id": "bcb5bbd5-3565-4845-a690-78dcf7d9938d",
-    "date": "2026-12-13",
-    "name": "VIII^ Naturosa Catania Marathon",
-    "location": "Catania (CT)",
-    "type": "Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "b71226e5-0ac6-4348-b980-738cca9f6bd8",
-    "date": "2026-12-13",
-    "name": "IV^ 13ª Fatica di Ercole \"Cinghiale di Erimanto\"",
-    "location": "Policoro (MT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "1a753b9a-59e4-48c2-8299-508f134ed1fc",
-    "date": "2026-12-13",
-    "name": "III^ Mezza Maratona del Tricolore",
-    "location": "Reggio Nell'emilia (RE)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "2b9732ea-efd3-42a6-9228-592d055c7984",
-    "date": "2026-12-13",
-    "name": "VIII^ Naturosa Half Marathon",
-    "location": "Catania (CT)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "67a61643-1393-4861-abc2-bf796059be95",
+    "id": "d0db42ee-5a7c-4a52-b1c8-8c449b1218f7",
     "date": "2026-12-13",
     "name": "XXX^ Maratona di Reggio Emilia Citta' del Tricolore",
     "location": "Reggio Nell'emilia (RE)",
@@ -2169,7 +2133,25 @@
     "isInternational": false
   },
   {
-    "id": "16a78da5-7752-4f34-a6e0-c24990f2b1af",
+    "id": "f8ed4081-9dac-4bc2-b6b1-b7ca2fd59c58",
+    "date": "2026-12-13",
+    "name": "VIII^ Naturosa Catania Marathon",
+    "location": "Catania (CT)",
+    "type": "Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "78e06c32-9ad2-4397-b177-41a240361ed5",
+    "date": "2026-12-13",
+    "name": "III^ Mezza Maratona del Tricolore",
+    "location": "Reggio Nell'emilia (RE)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "a34fe185-1b03-4e91-b0ed-b654a34a76d8",
     "date": "2026-12-13",
     "name": "XL^ Salento Half Marathon 2026",
     "location": "Collepasso (LE)",
@@ -2178,7 +2160,25 @@
     "isInternational": false
   },
   {
-    "id": "c9924d16-e8b6-4aaf-8732-33a4cb43c5bd",
+    "id": "e2158ddc-9a0a-4071-82ad-056b7fc6ef21",
+    "date": "2026-12-13",
+    "name": "IV^ 13ª Fatica di Ercole \"Cinghiale di Erimanto\"",
+    "location": "Policoro (MT)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "4bc74c98-a993-4995-beab-ffb3e815a445",
+    "date": "2026-12-13",
+    "name": "VIII^ Naturosa Half Marathon",
+    "location": "Catania (CT)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "7ea14fba-c599-4400-809a-f1151f73cab3",
     "date": "2026-12-13",
     "name": "XLVIII^ Invernalissima",
     "location": "Bastia Umbra (PG)",
@@ -2187,34 +2187,7 @@
     "isInternational": false
   },
   {
-    "id": "e7cd3234-bc42-4c88-936b-61957e202f67",
-    "date": "2026-12-20",
-    "name": "XLVII^ Corrida del Progresso",
-    "location": "Castel Maggiore (BO)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "0bd9f92a-4234-45e3-bb02-0e1b0dfebff0",
-    "date": "2026-12-20",
-    "name": "XX^ Maratonina della Citta' Murata",
-    "location": "Cittadella (PD)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "a770c0af-20b0-4c2d-8a00-8b2401364b4f",
-    "date": "2026-12-20",
-    "name": "XIX^ Mezza Maratona di Pisa La Pisanina",
-    "location": "Pisa (PI)",
-    "type": "Mezza Maratona",
-    "status": "Confermata",
-    "isInternational": false
-  },
-  {
-    "id": "a7f6e34d-7248-4a7c-ac52-97262f3a88f0",
+    "id": "0eb928da-4a04-498e-be3d-e0d8ed727700",
     "date": "2026-12-20",
     "name": "XXVII^ Maratona di Pisa",
     "location": "Pisa (PI)",
@@ -2223,10 +2196,37 @@
     "isInternational": false
   },
   {
-    "id": "f8c90256-857d-4405-bdf5-31aa69b58181",
+    "id": "9593a880-3110-42a5-a5d7-d288f7cff244",
+    "date": "2026-12-20",
+    "name": "XIX^ Mezza Maratona di Pisa La Pisanina",
+    "location": "Pisa (PI)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "522d0939-aa4e-4266-86bd-abda1e5c84c6",
     "date": "2026-12-20",
     "name": "VIII^ Half Marathon Arancia di Ribera D.O.P.",
     "location": "Ribera (AG)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "efc572b9-6cf5-4c2d-bf05-2c51ababfbdc",
+    "date": "2026-12-20",
+    "name": "XLVII^ Corrida del Progresso",
+    "location": "Castel Maggiore (BO)",
+    "type": "Mezza Maratona",
+    "status": "Confermata",
+    "isInternational": false
+  },
+  {
+    "id": "06a34c22-db55-4890-951a-605718c3ae37",
+    "date": "2026-12-20",
+    "name": "XX^ Maratonina della Citta' Murata",
+    "location": "Cittadella (PD)",
     "type": "Mezza Maratona",
     "status": "Confermata",
     "isInternational": false
